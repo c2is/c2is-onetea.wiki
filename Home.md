@@ -12,7 +12,7 @@ Pour démarrer un projet, il faut : <br>
     - Avoir installé NodeJs avec NPM<br>
     - Avoir installé les packages "Bower" & "Lessc" (si compilation less avec lessC, sinon compiler GUI)<br>
     - Initier son projet avec les fichiers de C2iS-OneTea via https://github.com/c2is/onetea-shell-utility<br>
-    - Modifier component.json avec les composants souhaités<br>
+    - Modifier component.json : [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Installation-des-composants-Bower)<br>
     - Lancer la commande Bower Install pour éxécuter le component.json
 
 ## Usages
