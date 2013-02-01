@@ -11,7 +11,7 @@
 ### JS - LIB
     "jquery": "~1.8.3"
     "jquery-ui": "git@github.com:jquery/jquery-ui.git"
-    "modernizr": "~2.6.2"
+    "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
     "headjs": "git@github.com:headjs/headjs.git"
     "selectivizr": "git@github.com:keithclark/selectivizr.git"
 
