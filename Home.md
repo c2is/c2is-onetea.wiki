@@ -26,4 +26,4 @@ _Best Practice_ : minifier, combiner, versionner et cacher les CSS et les JS <br
 
 
 ## List of components
-[Voir la liste des composants 'utiles'](#)
+[Voir la liste des composants 'utiles'](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
