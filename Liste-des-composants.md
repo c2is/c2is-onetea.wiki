@@ -9,9 +9,9 @@
     "Mobile-Detect": "git@github.com:serbanghita/mobile-detect.git"
 
 ### JS - LIB
-    "jquery": "git@github.com:jquery/jquery.git"
+    "jquery": "~1.8.3"
     "jquery-ui": "git@github.com:jquery/jquery-ui.git"
-    "modernizr": "git@github.com:modernizr/modernizr"
+    "modernizr": "~2.6.2"
     "headjs": "git@github.com:headjs/headjs.git"
     "selectivizr": "git@github.com:keithclark/selectivizr.git"
 
