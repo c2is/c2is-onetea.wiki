@@ -1,4 +1,4 @@
-# Components management
+# Installation des composants Bower
 
 L'installation des composants de OneTea se fait avec [Twitter Bower](http://github.com/twitter/bower).
 
