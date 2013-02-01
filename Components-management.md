@@ -23,7 +23,7 @@ Les dépendances sont alors installées localement via la commande `bower instal
     /components/modernizr/index.js
     /components/modernizr/modernizr.js
 
-L'approche la plus simple pour utiliser package Bower est juste de faire une référence au package manuellement depuis une balise script :
+L'approche la plus simple pour utiliser un 'package' Bower est juste de faire une référence au 'package' manuellement depuis une balise script :
 
 ```html
 <script src="components/modernizr/modernizr.js"></script>
