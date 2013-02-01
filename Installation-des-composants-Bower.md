@@ -7,13 +7,14 @@ Dans Bower, les dépendances sont listées dans un fichier ‘component.json’.
 
 ```json
 {
-  "name": "myProject",
-  "version": "1.0.0",
-  "dependencies": {
-    "c2is-less": "git@github.com:c2is/c2is-less-component.git",
-    "jquery": "~1.8.3",
-    "modernizr": "~2.6.1"
-  }
+	"name": "c2is-onetea",
+	"version": "1.0",
+	"main": "./path/to/main.css",
+	"dependencies": {
+		"c2is-less": "git@github.com:c2is/c2is-less-component.git",
+        "jquery": "~1.8.3",
+        "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
+	}
 }
 ```
 
