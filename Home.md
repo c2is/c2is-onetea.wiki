@@ -25,5 +25,9 @@ _Best Practice_ : minifier, combiner, versionner et cacher les CSS et les JS <br
     - Utilisation de CSS-JS-Booster (https://github.com/Schepp/CSS-JS-Booster) ; etc.
 
 
-## List of components
-[Voir la liste des composants 'utiles'](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
+## Liste de composants
+Vous trouverez une liste des composants que nous utilisons souvent : [Voir la liste des composants 'utiles'](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
+
+N'hésitez pas à la mettre à jour régulièrement.
+
+
