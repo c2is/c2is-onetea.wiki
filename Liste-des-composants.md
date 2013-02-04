@@ -2,18 +2,18 @@
 
 ### LESS / CSS:
 
-    "c2is-less": "git@github.com:c2is/c2is-less-component.git"
-    "normalize": "git@github.com:necolas/normalize.git
+    "c2is-less": "https://github.com/c2is/c2is-less-component.git"
+    "normalize": "https://github.com/necolas/normalize.css.git"
 
 ### PHP
-    "Mobile-Detect": "git@github.com:serbanghita/mobile-detect.git"
+    [!] "Mobile-Detect": "https://github.com/serbanghita/mobile-detect.git"
 
 ### JS - LIB
-    "jquery": "~1.8.3"
-    "jquery-ui": "git@github.com:jquery/jquery-ui.git"
+    "jquery": "~1.9.0"
+    "jquery-ui": "~1.10.0"
     "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
-    "headjs": "git@github.com:headjs/headjs.git"
-    "selectivizr": "git@github.com:keithclark/selectivizr.git"
+    "headjs": "https://github.com/headjs/headjs.git"
+    "selectivizr": "https://github.com/keithclark/selectivizr.git"
 
 ### JS - PLUGIN
     "jquery.colorbox": "git@github.com:jackmoore/colorbox.git"
