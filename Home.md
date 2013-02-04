@@ -11,7 +11,7 @@ Une page html (php, avec ses includes pour le header et le footer), un dossier c
 Pour démarrer un projet, il faut : <br>
     - Avoir installé `NodeJs` puis `Bower` : doc dispo sur le [wiki de C2iS](https://github.com/c2is/wiki/wiki/Installation-de--Bower-sur-Windows-7)<br>
     - Possibilité d'installer également `Lessc` (ou compiler GUI)<br>
-    - Initier son projet avec les fichiers de `C2iS-OneTea` via https://github.com/c2is/onetea-shell-utility<br>
+    - Initier son projet avec C2iS-OneTea (`OneTea install`) | cf. https://github.com/c2is/onetea-shell-utility<br>
     - Modifier `component.json` : [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Installation-des-composants-Bower)<br>
     - Lancer la commande `Bower Install` pour éxécuter le `component.json`
 
