@@ -6,7 +6,7 @@
     "normalize": "https://github.com/necolas/normalize.css.git"
 
 ### PHP
-    [!] "Mobile-Detect": "https://github.com/serbanghita/mobile-detect.git"
+    [!doesn't work] "Mobile-Detect": "https://github.com/serbanghita/mobile-detect.git"
 
 ### JS - LIB
     "jquery": "~1.9.0"
@@ -16,6 +16,6 @@
     "selectivizr": "https://github.com/keithclark/selectivizr.git"
 
 ### JS - PLUGIN
-    "jquery.colorbox": "git@github.com:jackmoore/colorbox.git"
-    "jquery.TipTip": "git://github.com/drewwilson/TipTip.git"
-    "jquery.jScrollPane": "git://github.com/vitch/jScrollPane.git"
+    "jquery.colorbox": "https://github.com/jackmoore/colorbox.git"
+    "jquery.TipTip": "https://github.com/drewwilson/TipTip.git"
+    "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git"
