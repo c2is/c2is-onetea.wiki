@@ -13,8 +13,8 @@ Pour démarrer un projet, il faut :
 * Avoir installé [onetea-shell-utility](https://github.com/c2is/onetea-shell-utility)
 
 ## Initier un projet Front-End
-* Lancer la commande `onetea install` pour cloner C2iS-OneTea dans le répertoire de travail
-* Modifier le fichier `component.json` en listant les composants souhaités | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Bower-et-ses-composants)
+* Lancer la commande `onetea install` pour rappatrier C2iS-OneTea dans le répertoire de travail
+* Renommer le fichier `example.component.json` en `component.json` : y lister les composants souhaités | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Bower-et-ses-composants)
 * Lancer la commande `Bower Install` pour éxécuter le `component.json` et les installer dans `/components/`
 
 ## Usages
