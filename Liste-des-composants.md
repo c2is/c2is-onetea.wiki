@@ -19,3 +19,6 @@
     "jquery.colorbox": "https://github.com/jackmoore/colorbox.git"
     "jquery.TipTip": "https://github.com/drewwilson/TipTip.git"
     "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git"
+
+### MOBILE
+    "Rachet": "https://github.com/maker/ratchet.git"
