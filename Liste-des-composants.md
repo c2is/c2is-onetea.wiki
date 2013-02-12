@@ -4,6 +4,7 @@
 
     "c2is-less": "https://github.com/c2is/c2is-less-component.git"
     "normalize": "https://github.com/necolas/normalize.css.git"
+    "Bootstrap": "https://github.com/twitter/bootstrap.git"
 
 ### PHP
     [!doesn't work] "Mobile-Detect": "https://github.com/serbanghita/mobile-detect.git"
@@ -19,6 +20,7 @@
     "jquery.colorbox": "https://github.com/jackmoore/colorbox.git"
     "jquery.TipTip": "https://github.com/drewwilson/TipTip.git"
     "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git"
+    "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git"
 
 ### MOBILE
     "Rachet": "https://github.com/maker/ratchet.git"
