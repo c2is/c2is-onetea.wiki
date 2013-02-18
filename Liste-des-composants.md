@@ -25,3 +25,4 @@
 
 ### MOBILE
     "Rachet": "https://github.com/maker/ratchet.git"
+    "zepto-page-transitions": "https://github.com/dgileadi/zepto-page-transitions.git"
