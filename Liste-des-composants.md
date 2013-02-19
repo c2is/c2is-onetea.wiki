@@ -12,6 +12,7 @@
 ### JS - LIB
     "jquery": "~1.9.0"
     "jquery-ui": "~1.10.0"
+    "zepto": "https://github.com/madrobby/zepto.git" (jQuery Lite)
     "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
     "headjs": "https://github.com/headjs/headjs.git"
     "selectivizr": "https://github.com/keithclark/selectivizr.git"
