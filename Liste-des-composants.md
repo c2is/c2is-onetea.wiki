@@ -24,5 +24,6 @@
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
 
 ### MOBILE
-    "Rachet": "https://github.com/maker/ratchet.git"
+    [!incompatible avec zepto-page-transitions] "Rachet": "https://github.com/maker/ratchet.git"
+    "bootstrap": "bootstrap"
     "zepto-page-transitions": "https://github.com/dgileadi/zepto-page-transitions.git"
