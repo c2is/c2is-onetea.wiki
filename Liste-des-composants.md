@@ -27,3 +27,4 @@
     [!incompatible avec zepto-page-transitions] "Rachet": "https://github.com/maker/ratchet.git"
     "bootstrap": "bootstrap"
     "zepto-page-transitions": "https://github.com/dgileadi/zepto-page-transitions.git"
+    "retina.js": "retina.js"
