@@ -1,7 +1,6 @@
 # Liste des composants
 
 ### LESS / CSS:
-
     "c2is-less": "https://github.com/c2is/c2is-less-component.git"
     "normalize": "https://github.com/necolas/normalize.css.git"
     "Bootstrap": "https://github.com/twitter/bootstrap.git"
@@ -21,10 +20,10 @@
     "jquery.colorbox": "https://github.com/jackmoore/colorbox.git" (popin)
     "jquery.TipTip": "https://github.com/drewwilson/TipTip.git" (tooltip)
     "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git" (skin scrollbar)
-    "jquery.perfectScrollbar": https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
+    "jquery.perfectScrollbar": "https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
+    "Swiper": "git://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
 
 ### MOBILE
-    "zepto-page-transitions": "https://github.com/dgileadi/zepto-page-transitions.git"
     "retina.js": "retina.js"
     "ratchet": "ratchet"
