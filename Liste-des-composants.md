@@ -4,6 +4,7 @@
     "c2is-less": "https://github.com/c2is/c2is-less-component.git"
     "normalize": "https://github.com/necolas/normalize.css.git"
     "Bootstrap": "https://github.com/twitter/bootstrap.git"
+    "lesshat": "lesshat"
 
 ### PHP
     [!doesn't work] "Mobile-Detect": "https://github.com/serbanghita/mobile-detect.git"
