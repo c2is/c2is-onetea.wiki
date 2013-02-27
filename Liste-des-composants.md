@@ -24,6 +24,7 @@
     "jquery.perfectScrollbar": "https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
     "Swiper": "git://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
+    "pullToRefresh": "http://usehook.com/hook/hook.zip"
 
 ### MOBILE
     "retina.js": "retina.js"
