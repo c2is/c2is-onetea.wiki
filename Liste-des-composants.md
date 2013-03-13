@@ -16,6 +16,7 @@
     "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
     "headjs": "https://github.com/headjs/headjs.git"
     "selectivizr": "https://github.com/keithclark/selectivizr.git"
+    "html5shiv": "html5shiv"
 
 ### JS - PLUGIN
     "jquery.colorbox": "https://github.com/jackmoore/colorbox.git" (popin)
