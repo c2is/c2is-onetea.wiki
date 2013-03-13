@@ -26,6 +26,9 @@
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
     "Swiper": "git://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
 
+### C2iS Tools
+    "offCanvas": "https://gist.github.com/5151068.git"
+
 ### MOBILE
     "retina.js": "retina.js"
     "ratchet": "ratchet"
