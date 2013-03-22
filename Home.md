@@ -32,7 +32,7 @@ Télécharger et installer `node.js/npm` [nodejs.org](http://nodejs.org/)
 <br>
 ## Initier un projet Front-End
 * Lancer la commande `onetea install` pour rappatrier C2iS-OneTea dans le répertoire de travail
-* Renommer le fichier `example.component.json` en `component.json` : y lister les composants souhaités | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Bower-et-ses-composants)
+* Renommer le fichier `example.component.json` en `component.json` : y lister les composants souhaités | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
 * Lancer la commande `Bower Install` pour éxécuter le `component.json` et les installer dans `/components/`
 
 
