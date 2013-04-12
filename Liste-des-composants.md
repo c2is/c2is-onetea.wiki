@@ -25,6 +25,7 @@
     "jquery.perfectScrollbar": "https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
     "Swiper": "git://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
+    "gmap3": "git://github.com/jbdemonte/gmap3.git"
 
 ### C2iS Tools
     "offCanvas": "https://gist.github.com/5151068.git"
