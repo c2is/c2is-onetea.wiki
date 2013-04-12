@@ -15,6 +15,7 @@
     "zepto": "https://github.com/madrobby/zepto.git" (jQuery Lite)
     "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
     "headjs": "https://github.com/headjs/headjs.git"
+    "headjsExtended": "git@github.com:Ricozor/c2is-headjs-extended.git"
     "selectivizr": "https://github.com/keithclark/selectivizr.git"
     "html5shiv": "html5shiv"
 
