@@ -34,10 +34,11 @@ Télécharger et installer `node.js/npm` [nodejs.org](http://nodejs.org/)
 * Lancer la commande `onetea install` pour rappatrier C2iS-OneTea dans le répertoire de travail
 * Renommer le fichier `example.component.json` en `component.json` : y lister les composants souhaités | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
 * Lancer la commande `Bower Install` pour éxécuter le `component.json` et les installer dans `/components/`
+
 <br>
 ## Initier un projet Front-End (Mobile)
-* Lancer la commande `onetea -b mobile install` pour rappatrier C2iS-OneTea (branch mobile) dans le répertoire de travail
-* Renommer le fichier `example.component.json` en `component.json` : y lister les composants souhaités | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
+* Lancer la commande `onetea -b mobile install` pour rappatrier C2iS-OneTea (branche mobile) dans le répertoire de travail
+* Lister les composants souhaités dans le fichier `component.json` | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
 * Lancer la commande `Bower Install` pour éxécuter le `component.json` et les installer dans `/components/`
 
 <br>
