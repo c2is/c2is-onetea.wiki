@@ -10,27 +10,32 @@ Une page html (php, avec ses includes pour le header et le footer), des dossiers
 Pour démarrer un projet :
 * `node.js/npm` doit être installé : [nodejs.org](http://nodejs.org/)
 
-### Si GruntJS a déjà été installé, il faut le supprimer :
-$ `npm uninstall -g grunt` <br>
+### (0a) Si GruntJS a déjà été installé, il faut le supprimer :
+`npm uninstall -g grunt` <br>
 
-### Si vous utilisez oneTea pour la première fois, il faut installer grunt-cli et bower en global
+### (0b) Si vous utilisez oneTea pour la première fois, il faut installer grunt-cli et bower en global
 $ `npm install -g grunt-cli` <br>
 $ `npm install -g bower` <br>
 
-### Pour initialiser un projet, 
-* il faut : 
+### (1) Installer oneTea dans un dossier projet :
+`git clone git://github.com/c2is/c2is-onetea.git` (clone de oneTea)<br>
+`cp -rf ./c2is-onetea/* ./` (copie des fichiers de oneTea) <br>
+`rm -rf ./c2is-onetea/` (suppression de oneTea) <br>
+
+### (2) Pour initialiser un projet :
+* Préparation des outils : 
  * lister les plugins Grunt (uglify, less, ...) dans `package.json` et dans `Gruntfile.js` 
  * lister les composants/vendors (jQuery, Modernizr, ...) dans `bower.json`
  * vérifier le dossier d'installation des composants Bower dans `.bowerrc` 
 
-* il faut installer les plugins GruntJS + les composants Bower et exécuter la commande `grunt` <br>
-$ `npm install` <br>
-$ `bower install` <br>
-$ `grunt` <br>
+* Installation des outils :
+ * `npm install` <br>
+ * `bower install` <br>
+ * `grunt` <br>
 
 
 
-<br><br>* * * * * A voir pour mettre à jour oneTea en version mobile * * * * *<br><br>
+<br><br>* * * * * A mettre à jour pour oneTea en version mobile * * * * *<br><br>
 ## Initier un projet Front-End (Mobile)
 * Lancer la commande `onetea -b mobile install` pour rappatrier C2iS-OneTea (branche mobile) dans le répertoire de travail
 * Lister les composants souhaités dans le fichier `component.json` | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
