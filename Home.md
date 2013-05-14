@@ -21,12 +21,18 @@ $ `npm install -g bower` <br>
 `git clone git://github.com/c2is/c2is-onetea.git` (clone de oneTea)<br>
 `cp -rf ./c2is-onetea/* ./` (copie des fichiers de oneTea) <br>
 `rm -rf ./c2is-onetea/` (suppression de oneTea) <br>
+Pensez à créer le fichier `.bowerrc` avec votre destination (/components, /vendors, ...)
+````json
+{
+  "directory" : "/vendors"
+}
+````
+et votre fichier `.gitignore` s'il n'existe pas déjà <br>
 
 ### (2) Pour initialiser un projet :
 * Préparation des outils : 
  * lister les plugins Grunt (uglify, less, ...) dans `package.json` et dans `Gruntfile.js` 
- * lister les composants/vendors (jQuery, Modernizr, ...) dans `bower.json`
- * vérifier le dossier d'installation des composants Bower dans `.bowerrc` 
+ * lister les composants/vendors (jQuery, Modernizr, ...) dans `bower.json` 
 
 * Installation des outils :
  * `npm install` <br>
