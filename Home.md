@@ -1,5 +1,3 @@
-# c2is-onetea
-
 ## Objectifs
 L'objectif de C2iS-OneTea est de mettre en place un kick-off, un kick starter, un boilerplate, un bootstrap, etc., enfin peu importe le nom, l'objectif est d'avoir une structure simple, rapide à déployer.
 
@@ -21,7 +19,7 @@ $ `npm install -g bower` <br>
 `git clone git://github.com/c2is/c2is-onetea.git` (clone de oneTea)<br>
 `cp -rf ./c2is-onetea/* ./` (copie des fichiers de oneTea) <br>
 `rm -rf ./c2is-onetea/` (suppression de oneTea) <br>
-Pensez à créer le fichier `.bowerrc` avec votre destination (/components, /vendors, ...)
+Pensez à créer le fichier `.bowerrc` avec votre destination (exemple dans notre cas: /vendors, ...)
 ````json
 {
   "directory" : "/vendors"
@@ -38,14 +36,6 @@ et votre fichier `.gitignore` s'il n'existe pas déjà <br>
  * `npm install` <br>
  * `bower install` <br>
  * `grunt` <br>
-
-
-
-<br><br>* * * * * A mettre à jour pour oneTea en version mobile * * * * *<br><br>
-## Initier un projet Front-End (Mobile)
-* Lancer la commande `onetea -b mobile install` pour rappatrier C2iS-OneTea (branche mobile) dans le répertoire de travail
-* Lister les composants souhaités dans le fichier `component.json` | cf [Installation des composants Bower](https://github.com/c2is/c2is-onetea/wiki/Liste-des-composants)
-* Lancer la commande `Bower Install` pour éxécuter le `component.json` et les installer dans `/components/`
 
 <br>
 ## Liste de composants
