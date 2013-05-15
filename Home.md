@@ -15,26 +15,19 @@ Pour démarrer un projet :
 $ `npm install -g grunt-cli` <br>
 $ `npm install -g bower` <br>
 
-### (1) Installer oneTea dans un dossier projet :
-`git clone git://github.com/c2is/c2is-onetea.git` (clone de oneTea)<br>
-`cp -rf ./c2is-onetea/* ./` (copie des fichiers de oneTea) <br>
-`rm -rf ./c2is-onetea/` (suppression de oneTea) <br>
-Pensez à créer le fichier `.bowerrc` avec votre destination (exemple dans notre cas: /vendors, ...)
-````json
-{
-  "directory" : "/vendors"
-}
-````
-et votre fichier `.gitignore` s'il n'existe pas déjà <br>
+### (1) Installer oneTea dans un dossier projet existant (ex: `/toto/`) :
+`git clone git://github.com/c2is/c2is-onetea.git .` (clone de oneTea)<br>
+`rm -rf .git` (suppression du dossier `.git` oneTea) <br>
 
 ### (2) Pour initialiser un projet :
 * Préparation des outils : 
  * lister les plugins Grunt (uglify, less, ...) dans `package.json` et dans `Gruntfile.js` 
+ * modifier le fichier `.bowerrc` avec votre destination (ex: /vendors, ...) `{ "directory" : "/vendors" }`
  * lister les composants/vendors (jQuery, Modernizr, ...) dans `bower.json` 
 
 * Installation des outils :
- * `npm install` <br>
- * `bower install` <br>
+ * `npm install` (installe les plugins grunt définis dans `package.json`)<br>
+ * `bower install` (installe les composants bower définis dans `bower.json`<br>
  * `grunt` <br>
 
 <br>
