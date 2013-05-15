@@ -28,7 +28,8 @@ Pour démarrer un projet :<br>
 * Installation des outils :
  * `npm install` (installe les plugins grunt définis dans `package.json`)<br>
  * `bower install` (installe les composants bower définis dans `bower.json`<br>
- * `grunt` <br>
+ * `grunt` (lance les premières tâches nécessaires) <br>
+ * `grunt watch` (grunt *** permet de lancer une tâche, comme le watch : ici /js et /less)
 
 <br>
 ## Liste de composants
