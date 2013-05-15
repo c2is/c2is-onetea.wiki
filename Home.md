@@ -5,15 +5,15 @@ Une page html (php, avec ses includes pour le header et le footer), des dossiers
 
 <br>
 ## Pré-requis (environnement de travail)
-Pour démarrer un projet :
-* `node.js/npm` doit être installé : [nodejs.org](http://nodejs.org/)
+Pour démarrer un projet :<br>
+`node.js/npm` doit être installé : [nodejs.org](http://nodejs.org/)
 
 ### (0a) Si GruntJS a déjà été installé, il faut le supprimer :
 `npm uninstall -g grunt` <br>
 
 ### (0b) Si vous utilisez oneTea pour la première fois, il faut installer grunt-cli et bower en global
-$ `npm install -g grunt-cli` <br>
-$ `npm install -g bower` <br>
+`npm install -g grunt-cli` <br>
+`npm install -g bower` <br>
 
 ### (1) Installer oneTea dans un dossier projet existant (ex: `/toto/`) :
 `git clone git://github.com/c2is/c2is-onetea.git .` (clone de oneTea)<br>
