@@ -20,7 +20,7 @@
     "html5shiv": "html5shiv"
 
 ### JS - PLUGIN
-    "jquery.colorbox": "https://github.com/jackmoore/colorbox.git" (popin)
+    "jquery-colorbox": "https://github.com/jackmoore/colorbox.git" (popin)
     "jquery.TipTip": "https://github.com/drewwilson/TipTip.git" (tooltip)
     "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git" (skin scrollbar)
     "jquery.perfectScrollbar": "https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
