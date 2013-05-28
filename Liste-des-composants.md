@@ -22,6 +22,7 @@
 ### JS - PLUGIN
     "jquery-colorbox": "https://github.com/jackmoore/colorbox.git" (popin)
     "jquery.TipTip": "https://github.com/drewwilson/TipTip.git" (tooltip)
+    "tooltipster": "https://github.com/iamceege/tooltipster.git" (tooltip)
     "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git" (skin scrollbar)
     "jquery.perfectScrollbar": "https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
