@@ -10,8 +10,8 @@
     [!doesn't work] "Mobile-Detect": "https://github.com/serbanghita/mobile-detect.git"
 
 ### JS - LIB
-    "jquery": "~1.9.0"
-    "jquery-ui": "~1.10.0"
+    "jquery": "1.9.0"
+    "jquery-ui": "1.10.0"
     "zepto": "https://github.com/madrobby/zepto.git" (jQuery Lite)
     "modernizr": "https://raw.github.com/josh/sprockets-modernizr/2.6.2/modernizr.js"
     "headjs": "https://github.com/headjs/headjs.git"
