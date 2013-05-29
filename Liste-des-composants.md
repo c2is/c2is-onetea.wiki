@@ -29,6 +29,7 @@
     "Swiper": "git://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
     "gmap3": "git://github.com/jbdemonte/gmap3.git"
     "stylish-select": "https://github.com/scottdarby/Stylish-Select.git" (skin select)
+    "iCheck": "https://github.com/damirfoy/iCheck.git" (skin formulaires)
 
 ### C2iS Tools
     "offCanvas": "https://gist.github.com/5151068.git"
