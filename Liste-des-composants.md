@@ -38,3 +38,4 @@
     "retina.js": "retina.js"
     "ratchet": "ratchet"
     "iscroll": "iscroll"
+    "fixedfixed": "https://github.com/filamentgroup/fixed-fixed.git" (gestion du position:fixed comme sur jQuery Mobile)
