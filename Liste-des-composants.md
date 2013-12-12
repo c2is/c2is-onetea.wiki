@@ -30,6 +30,7 @@
     "gmap3": "https://github.com/jbdemonte/gmap3.git"
     "stylish-select": "https://github.com/scottdarby/Stylish-Select.git" (custom select boxes)
     "selectBoxIt"; "https://github.com/gfranko/jquery.selectBoxIt.js.git" (custom select boxes & options on desktop, and preserves the default behavior of options on tablet and mobile browsers)
+    "select2": https://github.com/ivaynberg/select2.git (custom select boxes with search filter - preserve dropdown position)
     "iCheck": "https://github.com/damirfoy/iCheck.git" (skin formulaires)
     "imagesLoaded": "https://github.com/desandro/imagesloaded.git" (Detect when images have been loaded)
     "NProgress": "https://github.com/rstacruz/nprogress.git" (Add progress to your Ajax calls)
