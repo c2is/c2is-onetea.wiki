@@ -29,10 +29,10 @@
     "Swiper": "https://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
     "gmap3": "https://github.com/jbdemonte/gmap3.git"
     "stylish-select": "https://github.com/scottdarby/Stylish-Select.git" (custom select boxes)
-    "selectBoxIt"; "https://github.com/gfranko/jquery.selectBoxIt.js" (custom select boxes & options on desktop, and preserves the default behavior of options on tablet and mobile browsers)
+    "selectBoxIt"; "https://github.com/gfranko/jquery.selectBoxIt.js.git" (custom select boxes & options on desktop, and preserves the default behavior of options on tablet and mobile browsers)
     "iCheck": "https://github.com/damirfoy/iCheck.git" (skin formulaires)
-    "imagesLoaded": "https://github.com/desandro/imagesloaded" (Detect when images have been loaded)
-    "NProgress": "https://github.com/rstacruz/nprogress" (Add progress to your Ajax calls)
+    "imagesLoaded": "https://github.com/desandro/imagesloaded.git" (Detect when images have been loaded)
+    "NProgress": "https://github.com/rstacruz/nprogress.git" (Add progress to your Ajax calls)
 
 ### C2iS Tools
     "offCanvas": "https://gist.github.com/5151068.git"
@@ -42,3 +42,4 @@
     "ratchet": "ratchet"
     "iscroll": "iscroll"
     "fixedfixed": "https://github.com/filamentgroup/fixed-fixed.git" (gestion du position:fixed comme sur jQuery Mobile)
+    "matchMedia": "https://github.com/paulirish/matchMedia.js.git" (test whether a CSS media type or media query applies)
