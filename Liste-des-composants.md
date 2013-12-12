@@ -5,6 +5,8 @@
     "normalize": "https://github.com/necolas/normalize.css.git"
     "Bootstrap": "https://github.com/twitter/bootstrap.git"
     "lesshat": "lesshat"
+    "csscomb": "https://github.com/csscomb/grunt-csscomb.git" (sorting CSS properties)
+    "autoprefixer": "https://github.com/ai/autoprefixer.git" ( add vendor prefixes using values from the Can I Use)
 
 ### PHP
     "Mobile-Detect": "git@github.com:serbanghita/Mobile-Detect.git"
