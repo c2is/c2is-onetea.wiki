@@ -26,10 +26,13 @@
     "jquery.jScrollPane": "https://github.com/vitch/jScrollPane.git" (skin scrollbar)
     "jquery.perfectScrollbar": "https://github.com/noraesae/perfect-scrollbar.git" (skin scrollbar)
     "jquery.ResponsiveSlides": "https://github.com/viljamis/ResponsiveSlides.js.git" (cross-fade responsive simple slider)
-    "Swiper": "git://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
-    "gmap3": "git://github.com/jbdemonte/gmap3.git"
-    "stylish-select": "https://github.com/scottdarby/Stylish-Select.git" (skin select)
+    "Swiper": "https://github.com/nolimits4web/Swiper.git" (Responsive slider for mobile)
+    "gmap3": "https://github.com/jbdemonte/gmap3.git"
+    "stylish-select": "https://github.com/scottdarby/Stylish-Select.git" (custom select boxes)
+    "selectBoxIt"; "https://github.com/gfranko/jquery.selectBoxIt.js" (custom select boxes & options on desktop, and preserves the default behavior of options on tablet and mobile browsers)
     "iCheck": "https://github.com/damirfoy/iCheck.git" (skin formulaires)
+    "imagesLoaded": "https://github.com/desandro/imagesloaded" (Detect when images have been loaded)
+    "NProgress": "https://github.com/rstacruz/nprogress" (Add progress to your Ajax calls)
 
 ### C2iS Tools
     "offCanvas": "https://gist.github.com/5151068.git"
