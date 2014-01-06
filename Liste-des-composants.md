@@ -36,6 +36,11 @@
     "iCheck": "https://github.com/damirfoy/iCheck.git" (skin formulaires)
     "imagesLoaded": "https://github.com/desandro/imagesloaded.git" (Detect when images have been loaded)
     "NProgress": "https://github.com/rstacruz/nprogress.git" (Add progress to your Ajax calls)
+    "easydropdown": https://github.com/patrickkunka/easydropdown (skin select)
+    "Minimalect": https://github.com/groenroos/minimalect (skin select)
+    "Squishy": https://github.com/pxldot/squishy (resizes text to fit container)
+    "Succinct": https://github.com/micjamking/Succinct (js de troncature)
+    "Chardin.js" https://github.com/heelhook/chardin.js (Simple overlay instructions)
 
 ### C2iS Tools
     "offCanvas": "https://gist.github.com/5151068.git"
