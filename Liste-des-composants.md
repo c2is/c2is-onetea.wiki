@@ -41,6 +41,7 @@
     "Squishy": https://github.com/pxldot/squishy (resizes text to fit container)
     "Succinct": https://github.com/micjamking/Succinct (js de troncature)
     "Chardin.js" https://github.com/heelhook/chardin.js (Simple overlay instructions)
+    "ResizeEnd" https://github.com/nielse63/jQuery-ResizeEnd (plugin to handle events after a completed-resize)
 
 ### C2iS Tools
     "offCanvas": "https://gist.github.com/5151068.git"
