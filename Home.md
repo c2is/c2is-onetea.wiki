@@ -41,3 +41,6 @@ N'hésitez pas à la mettre à jour régulièrement.<br><br><br>
 ### Contact
 LGU
 <br><br>
+
+### Troubleshoot
+Si Node n'est pas　à jour : http://davidwalsh.name/upgrade-nodejs
