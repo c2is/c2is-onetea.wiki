@@ -43,4 +43,4 @@ LGU
 <br><br>
 
 ### Troubleshoot
-Si Node n'est pas　à jour : http://davidwalsh.name/upgrade-nodejs
+Si Node n'est pas à jour : http://davidwalsh.name/upgrade-nodejs
