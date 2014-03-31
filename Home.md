@@ -43,7 +43,7 @@ LGU
 <br><br>
 
 ## Troubleshoot
-### Si Node n'est pas à jour :
+### Mise à jour de node (npm) :
 ````
 sudo npm cache clean -f
 sudo npm install -g n
