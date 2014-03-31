@@ -38,10 +38,6 @@ Vous trouverez une liste de plugins pour GruntJS que vous pouvez ajouter à vos 
 
 N'hésitez pas à la mettre à jour régulièrement.<br><br><br>
 
-### Contact
-LGU
-<br><br>
-
 ## Troubleshoot
 ### Mise à jour de node (npm) :
 ````
@@ -49,3 +45,7 @@ sudo npm cache clean -f
 sudo npm install -g n
 sudo n stable
 ````
+
+### Contact
+LGU
+<br><br>
