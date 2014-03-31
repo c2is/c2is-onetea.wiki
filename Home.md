@@ -42,5 +42,10 @@ N'hésitez pas à la mettre à jour régulièrement.<br><br><br>
 LGU
 <br><br>
 
-### Troubleshoot
-Si Node n'est pas à jour : http://davidwalsh.name/upgrade-nodejs
+## Troubleshoot
+### Si Node n'est pas à jour :
+````
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable
+````
