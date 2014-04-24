@@ -15,6 +15,16 @@ Pour démarrer un projet :<br>
 `npm install -g grunt-cli` <br>
 `npm install -g bower` <br>
 
+### (0c) vérifier que vous avez la dernière version de nodejs et npm
+dans la console : `npm version` <br>
+````
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable
+````
+sources : http://davidwalsh.name/upgrade-nodejs
+ou télécharger l'installer nodejs/nmp ici : http://nodejs.org/download/
+
 ### (1) Installer oneTea dans un dossier projet existant (ex: `/toto/`) :
 `git clone git://github.com/c2is/c2is-onetea.git .` (clone de oneTea)<br>
 `rm -rf .git` (suppression du dossier `.git` oneTea) <br>
@@ -37,14 +47,6 @@ Vous trouverez une liste des composants que nous utilisons souvent : [Voir la li
 Vous trouverez une liste de plugins pour GruntJS que vous pouvez ajouter à vos projets pour automatiser certaines tâches : [Voir la liste](https://github.com/c2is/c2is-onetea/wiki/Liste-de-plugins-pour-GruntJS)
 
 N'hésitez pas à la mettre à jour régulièrement.<br><br><br>
-
-## Troubleshoot
-### Mise à jour de node (npm) :
-````
-sudo npm cache clean -f
-sudo npm install -g n
-sudo n stable
-````
 
 ### Contact
 LGU
