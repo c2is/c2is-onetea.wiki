@@ -22,7 +22,7 @@ sudo npm cache clean -f
 sudo npm install -g n
 sudo n stable
 ````
-sources : http://davidwalsh.name/upgrade-nodejs
+sources : http://davidwalsh.name/upgrade-nodejs<br>
 ou télécharger l'installer nodejs/nmp ici : http://nodejs.org/download/
 
 ### (1) Installer oneTea dans un dossier projet existant (ex: `/toto/`) :
