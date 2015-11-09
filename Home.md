@@ -37,7 +37,7 @@ ou télécharger l'installer nodejs/nmp ici : http://nodejs.org/download/
 
 * Installation des outils :
  * `npm install` (installe les plugins grunt définis dans `package.json`)<br>
- * `bower install` (installe les composants bower définis dans `bower.json`) /!\ à faire uniquement par la personne qui initie le projet<br>
+ * `bower install` (installe les composants bower définis dans `bower.json`) **/!\ à faire uniquement par la personne qui initie le projet**<br>
  * `grunt` (lance les premières tâches nécessaires) <br>
  * `grunt watch` (grunt *** permet de lancer une tâche, comme le watch : ici /js et /less)
 
